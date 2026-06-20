@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog — Hilco Library</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+<nav>
+    <ul class="nav-links">
+
+        <li class="logo">
+            <a href="index.html">
+                <i class="fa-solid fa-book-open" style="font-size:20px;"></i>
+            </a>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="index.html#welcome">Discover</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>Discover</h4>
+                        <ul>
+                            <li><a href="index.html#welcome">The Library</a></li>
+                            <li><a href="index.html#reading">Reading Room</a></li>
+                            <li><a href="index.html#digital">Digital Lending</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="catalog.html">Collections</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>Browse</h4>
+                        <ul>
+                            <li><a href="catalog.html">Full Catalog</a></li>
+                            <li><a href="index.html#featured">Featured Books</a></li>
+                            <li><a href="index.html#fiction">Rare &amp; Classic</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="index.html#study-rooms">Students</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>For Students</h4>
+                        <ul>
+                            <li><a href="index.html#study-rooms">Study Rooms</a></li>
+                            <li><a href="index.html#reviews">Student Reviews</a></li>
+                            <li><a href="index.html#events">Events &amp; Talks</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="index.html#membership">Membership</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>Join Us</h4>
+                        <ul>
+                            <li><a href="index.html#membership">Free Membership</a></li>
+                            <li><a href="index.html#membership">Renew</a></li>
+                            <li><a href="index.html#membership">Borrowing Rules</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-icons">
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </li>
+
+        <li class="nav-icons">
+            <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+        </li>
+
+    </ul>
+</nav>
+    </header>
+
+    <!-- page header -->
+    <section class="catalog-head">
+        <h1>Browse the Catalog</h1>
+        <p>120,000 titles, curated into collections you'll love.</p>
+
+        <div class="catalog-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search titles, authors, subjects…" aria-label="Search the catalog">
+        </div>
+
+        <div class="filter-chips">
+            <a href="#" class="chip chip-active">All</a>
+            <a href="#" class="chip">Fiction</a>
+            <a href="#" class="chip">Science</a>
+            <a href="#" class="chip">History</a>
+            <a href="#" class="chip">Self-help</a>
+            <a href="#" class="chip">Rare</a>
+        </div>
+    </section>
+
+    <!-- book grid -->
+    <section class="book-grid">
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book1.jpg" alt="Cover of Fikir Eske Mekabir">
+                <span class="book-tag">Fiction</span>
+            </div>
+            <h3>Fikir Eske Mekabir</h3>
+            <p class="book-author">Haddis Alemayehu</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★★</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book2.jpg" alt="Cover of Oromay">
+                <span class="book-tag">Fiction</span>
+            </div>
+            <h3>Oromay</h3>
+            <p class="book-author">Bealu Girma</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★★</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book3.jpg" alt="Cover of The Thirteenth Sun">
+                <span class="book-tag">Fiction</span>
+            </div>
+            <h3>The Thirteenth Sun</h3>
+            <p class="book-author">Daniachew Worku</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★☆</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book4.jpg" alt="Cover of Sapiens">
+                <span class="book-tag">History</span>
+            </div>
+            <h3>Sapiens</h3>
+            <p class="book-author">Yuval Noah Harari</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★★</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book5.jpg" alt="Cover of Atomic Habits">
+                <span class="book-tag">Self-help</span>
+            </div>
+            <h3>Atomic Habits</h3>
+            <p class="book-author">James Clear</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★★</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book6.jpg" alt="Cover of Thinking, Fast and Slow">
+                <span class="book-tag">Science</span>
+            </div>
+            <h3>Thinking, Fast and Slow</h3>
+            <p class="book-author">Daniel Kahneman</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★☆</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book4.jpg" alt="Cover of A Brief History of Time">
+                <span class="book-tag">Science</span>
+            </div>
+            <h3>A Brief History of Time</h3>
+            <p class="book-author">Stephen Hawking</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★★</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+        <article class="book-card">
+            <div class="book-cover">
+                <img src="./images/Books/book6.jpg" alt="Cover of Educated">
+                <span class="book-tag">History</span>
+            </div>
+            <h3>Educated</h3>
+            <p class="book-author">Tara Westover</p>
+            <div class="book-foot">
+                <span class="book-stars">★★★★★</span>
+                <a href="#" class="book-btn">Borrow</a>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- footer -->
+<footer class="footer-wrapper">
+    <div class="internal-wrapper">
+
+        <div class="upper-text-container">
+            <p>
+                1. Membership is free for all enrolled students and staff. Borrowing limits,
+                renewal periods, and overdue policies apply and may change during exam season.
+                Digital lending requires an active membership and is subject to publisher
+                availability. Rare and reference titles may be reading-room only.
+                <a href="#">Full terms apply</a>
+            </p>
+        </div>
+
+        <div class="footer-links-wrapper">
+
+            <div class="links-wrapper-1">
+                <h3>Browse</h3>
+                <ul>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="index.html#featured">Featured Books</a></li>
+                    <li><a href="index.html#fiction">Rare &amp; Classic</a></li>
+                    <li><a href="index.html#digital">Digital Lending</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-2">
+                <h3>For Students</h3>
+                <ul>
+                    <li><a href="index.html#study-rooms">Study Rooms</a></li>
+                    <li><a href="index.html#reviews">Reviews</a></li>
+                    <li><a href="index.html#events">Events</a></li>
+                    <li><a href="index.html#membership">Membership</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-3">
+                <h3>Visit</h3>
+                <ul>
+                    <li><a href="#">Opening Hours</a></li>
+                    <li><a href="#">Directions</a></li>
+                    <li><a href="#">Floor Map</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-4">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Donate</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-5">
+                <h3>Follow</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Telegram</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="my-apple-wrapper">
+            More ways to read: <a href="catalog.html">Browse the catalog</a>
+            or <a href="index.html#membership">join the library</a> today.
+        </div>
+
+        <div class="copyright-wrapper">
+
+            <div class="copyright">
+                Copyright &copy; 2026 Hilco Library. All rights reserved.
+            </div>
+
+            <div class="footer-links-terms">
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Borrowing Rules</a></li>
+                    <li><a href="#">Site Map</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-country">
+                <div class="flag-wrapper">
+                    <img src="./images/Logos and Icons/ethiopia-flag.png" alt="Ethiopia Flag">
+                </div>
+                <div class="footer-country-name">
+                    Ethiopia
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

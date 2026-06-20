@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilco Library — Home</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+<nav>
+    <ul class="nav-links">
+
+        <li class="logo">
+            <a href="index.html">
+                <i class="fa-solid fa-book-open" style="font-size:20px;"></i>
+            </a>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="#welcome">Discover</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>Discover</h4>
+                        <ul>
+                            <li><a href="#welcome">The Library</a></li>
+                            <li><a href="#reading">Reading Room</a></li>
+                            <li><a href="#digital">Digital Lending</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="catalog.html">Collections</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>Browse</h4>
+                        <ul>
+                            <li><a href="catalog.html">Full Catalog</a></li>
+                            <li><a href="#featured">Featured Books</a></li>
+                            <li><a href="#fiction">Rare &amp; Classic</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="#study-rooms">Students</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>For Students</h4>
+                        <ul>
+                            <li><a href="#study-rooms">Study Rooms</a></li>
+                            <li><a href="#reviews">Student Reviews</a></li>
+                            <li><a href="#events">Events &amp; Talks</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="#events">Events</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>What's On</h4>
+                        <ul>
+                            <li><a href="#events">Author Talks</a></li>
+                            <li><a href="#events">Book Clubs</a></li>
+                            <li><a href="#events">Workshops</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="#membership">Membership</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>Join Us</h4>
+                        <ul>
+                            <li><a href="#membership">Free Membership</a></li>
+                            <li><a href="#membership">Renew</a></li>
+                            <li><a href="#membership">Borrowing Rules</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-item has-dropdown">
+            <a href="#">Support</a>
+            <div class="dropdown">
+                <div class="dropdown-inner">
+                    <div class="dropdown-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </li>
+
+        <li class="nav-icons">
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+        </li>
+
+        <li class="nav-icons">
+            <a href="#"><i class="fa-regular fa-bookmark"></i></a>
+        </li>
+
+    </ul>
+</nav>
+    </header>
+    <!-- end header -->
+
+    <!-- starting hero banners -->
+    <main>
+<section class="hero-banner" id="welcome">
+    <div class="center">
+        <h1>Hilco Library</h1>
+        <div>
+            <h2>Where every page begins a journey.</h2>
+        </div>
+        <div>
+            <button class="btn-blue">Explore Collections</button>
+            <button class="btn-ghost">Become a member</button>
+        </div>
+    </div>
+</section>
+
+<section class="hero-banner" id="reading">
+    <div class="center">
+        <h1>The Reading Room</h1>
+        <div>
+            <h2>Quiet corners. Warm light. Infinite stories.</h2>
+        </div>
+        <div>
+            <button class="btn-blue">Take a tour</button>
+        </div>
+    </div>
+</section>
+
+<section class="hero-banner" id="digital">
+    <div class="center">
+        <h1>Digital Lending</h1>
+        <div>
+            <h2>Borrow e-books and audiobooks instantly.</h2>
+        </div>
+        <div>
+            <button class="btn-blue">Learn more</button>
+            <button class="btn-ghost">Browse</button>
+        </div>
+    </div>
+</section>
+
+<!-- two-up banner rows -->
+<section class="container">
+    <div class="common" id="study-rooms">
+        <h1>Student Spaces</h1>
+        <h3>Bookable study rooms for focused work.</h3>
+        <div>
+            <button class="btn-blue">Reserve</button>
+            <button class="btn-ghost">Learn more</button>
+        </div>
+    </div>
+
+    <div class="common" id="events">
+        <h1>Events &amp; Talks</h1>
+        <h3>Author readings, workshops and book clubs.</h3>
+        <div>
+            <button class="btn-blue">See what's on</button>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="common" id="fiction">
+        <h1>Rare &amp; Classic</h1>
+        <h3>First editions and timeless collections, curated for you.</h3>
+        <div>
+            <button class="btn-blue">Browse rare books</button>
+        </div>
+    </div>
+
+    <div class="common" id="membership">
+        <h1>The Full Catalog</h1>
+        <h3>120,000 titles across every subject.</h3>
+        <div>
+            <a href="catalog.html"><button class="btn-blue">Open catalog</button></a>
+        </div>
+    </div>
+</section>
+
+<!-- featured books carousel -->
+<section class="featured" id="featured">
+    <h2>Featured this month.</h2>
+    <p class="section-sub">Handpicked Ethiopian classics and global bestsellers.</p>
+    <div class="carousel carousel--cards">
+        <div class="carousel-track carousel-track--marquee">
+
+            <div class="slide slide--book">
+                <img src="./images/Books/book1.jpg" alt="Fikir Eske Mekabir">
+                <span class="card-service">Fiction</span>
+                <div class="card-overlay">
+                    <p class="card-title">Fikir Eske Mekabir</p>
+                    <p class="card-author">Haddis Alemayehu</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card">Borrow</a>
+                </div>
+            </div>
+
+            <div class="slide slide--book">
+                <img src="./images/Books/book2.jpg" alt="Oromay">
+                <span class="card-service">Fiction</span>
+                <div class="card-overlay">
+                    <p class="card-title">Oromay</p>
+                    <p class="card-author">Bealu Girma</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card">Borrow</a>
+                </div>
+            </div>
+
+            <div class="slide slide--book">
+                <img src="./images/Books/book3.jpg" alt="The Thirteenth Sun">
+                <span class="card-service">Fiction</span>
+                <div class="card-overlay">
+                    <p class="card-title">The Thirteenth Sun</p>
+                    <p class="card-author">Daniachew Worku</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card">Borrow</a>
+                </div>
+            </div>
+
+            <div class="slide slide--book">
+                <img src="./images/Books/book4.jpg" alt="Sapiens">
+                <span class="card-service">History</span>
+                <div class="card-overlay">
+                    <p class="card-title">Sapiens</p>
+                    <p class="card-author">Yuval Noah Harari</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card">Borrow</a>
+                </div>
+            </div>
+
+            <div class="slide slide--book">
+                <img src="./images/Books/book5.jpg" alt="Atomic Habits">
+                <span class="card-service">Self-help</span>
+                <div class="card-overlay">
+                    <p class="card-title">Atomic Habits</p>
+                    <p class="card-author">James Clear</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card">Borrow</a>
+                </div>
+            </div>
+
+            <div class="slide slide--book">
+                <img src="./images/Books/book6.jpg" alt="Thinking, Fast and Slow">
+                <span class="card-service">Science</span>
+                <div class="card-overlay">
+                    <p class="card-title">Thinking, Fast and Slow</p>
+                    <p class="card-author">Daniel Kahneman</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card">Borrow</a>
+                </div>
+            </div>
+
+            <!-- duplicated for seamless marquee -->
+            <div class="slide slide--book" aria-hidden="true">
+                <img src="./images/Books/book1.jpg" alt="">
+                <span class="card-service">Fiction</span>
+                <div class="card-overlay">
+                    <p class="card-title">Fikir Eske Mekabir</p>
+                    <p class="card-author">Haddis Alemayehu</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card" tabindex="-1">Borrow</a>
+                </div>
+            </div>
+            <div class="slide slide--book" aria-hidden="true">
+                <img src="./images/Books/book2.jpg" alt="">
+                <span class="card-service">Fiction</span>
+                <div class="card-overlay">
+                    <p class="card-title">Oromay</p>
+                    <p class="card-author">Bealu Girma</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card" tabindex="-1">Borrow</a>
+                </div>
+            </div>
+            <div class="slide slide--book" aria-hidden="true">
+                <img src="./images/Books/book3.jpg" alt="">
+                <span class="card-service">Fiction</span>
+                <div class="card-overlay">
+                    <p class="card-title">The Thirteenth Sun</p>
+                    <p class="card-author">Daniachew Worku</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card" tabindex="-1">Borrow</a>
+                </div>
+            </div>
+            <div class="slide slide--book" aria-hidden="true">
+                <img src="./images/Books/book4.jpg" alt="">
+                <span class="card-service">History</span>
+                <div class="card-overlay">
+                    <p class="card-title">Sapiens</p>
+                    <p class="card-author">Yuval Noah Harari</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card" tabindex="-1">Borrow</a>
+                </div>
+            </div>
+            <div class="slide slide--book" aria-hidden="true">
+                <img src="./images/Books/book5.jpg" alt="">
+                <span class="card-service">Self-help</span>
+                <div class="card-overlay">
+                    <p class="card-title">Atomic Habits</p>
+                    <p class="card-author">James Clear</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card" tabindex="-1">Borrow</a>
+                </div>
+            </div>
+            <div class="slide slide--book" aria-hidden="true">
+                <img src="./images/Books/book6.jpg" alt="">
+                <span class="card-service">Science</span>
+                <div class="card-overlay">
+                    <p class="card-title">Thinking, Fast and Slow</p>
+                    <p class="card-author">Daniel Kahneman</p>
+                    <a href="catalog.html" class="btn btn-fill btn-card" tabindex="-1">Borrow</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="reviews" id="reviews">
+    <h2>Loved by students.</h2>
+    <p class="section-sub">Real reviews from readers across campus.</p>
+    <div class="carousel carousel--reviews">
+        <div class="carousel-track carousel-track--marquee">
+
+            <div class="slide slide--review">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"I read <em>Fikir Eske Mekabir</em> here in one weekend. The reading room is the calmest place on campus — it genuinely changed how I study."</p>
+                <div class="review-person">
+                    <img src="./images/Students/student1.jpg" alt="Selamawit Girma">
+                    <div>
+                        <strong>Selamawit Girma</strong>
+                        <span>Psychology, Year 2</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide slide--review">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Found a rare copy of <em>Oromay</em> in the collection. The digital lending app means I never lose my place between visits."</p>
+                <div class="review-person">
+                    <img src="./images/Students/student2.jpg" alt="Yonas Tadesse">
+                    <div>
+                        <strong>Yonas Tadesse</strong>
+                        <span>History, Year 3</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide slide--review">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                </div>
+                <p class="review-text">"<em>Atomic Habits</em> hit different reading it by the window here. Booking a study room takes ten seconds. Honestly my favourite spot."</p>
+                <div class="review-person">
+                    <img src="./images/Students/student3.jpg" alt="Meron Haile">
+                    <div>
+                        <strong>Meron Haile</strong>
+                        <span>Engineering, Year 1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- duplicated for seamless marquee -->
+            <div class="slide slide--review" aria-hidden="true">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"I read <em>Fikir Eske Mekabir</em> here in one weekend. The reading room is the calmest place on campus — it genuinely changed how I study."</p>
+                <div class="review-person">
+                    <img src="./images/Students/student1.jpg" alt="">
+                    <div>
+                        <strong>Selamawit Girma</strong>
+                        <span>Psychology, Year 2</span>
+                    </div>
+                </div>
+            </div>
+            <div class="slide slide--review" aria-hidden="true">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"Found a rare copy of <em>Oromay</em> in the collection. The digital lending app means I never lose my place between visits."</p>
+                <div class="review-person">
+                    <img src="./images/Students/student2.jpg" alt="">
+                    <div>
+                        <strong>Yonas Tadesse</strong>
+                        <span>History, Year 3</span>
+                    </div>
+                </div>
+            </div>
+            <div class="slide slide--review" aria-hidden="true">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                </div>
+                <p class="review-text">"<em>Atomic Habits</em> hit different reading it by the window here. Booking a study room takes ten seconds. Honestly my favourite spot."</p>
+                <div class="review-person">
+                    <img src="./images/Students/student3.jpg" alt="">
+                    <div>
+                        <strong>Meron Haile</strong>
+                        <span>Engineering, Year 1</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    </main>
+
+    <!-- footer section -->
+<footer class="footer-wrapper">
+    <div class="internal-wrapper">
+
+        <div class="upper-text-container">
+            <p>
+                1. Membership is free for all enrolled students and staff. Borrowing limits,
+                renewal periods, and overdue policies apply and may change during exam season.
+                Digital lending requires an active membership and is subject to publisher
+                availability. Rare and reference titles may be reading-room only.
+                <a href="#">Full terms apply</a>
+            </p>
+        </div>
+
+        <div class="footer-links-wrapper">
+
+            <div class="links-wrapper-1">
+                <h3>Browse</h3>
+                <ul>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="#featured">Featured Books</a></li>
+                    <li><a href="#fiction">Rare &amp; Classic</a></li>
+                    <li><a href="#digital">Digital Lending</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-2">
+                <h3>For Students</h3>
+                <ul>
+                    <li><a href="#study-rooms">Study Rooms</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#membership">Membership</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-3">
+                <h3>Visit</h3>
+                <ul>
+                    <li><a href="#">Opening Hours</a></li>
+                    <li><a href="#">Directions</a></li>
+                    <li><a href="#">Floor Map</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-4">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Donate</a></li>
+                </ul>
+            </div>
+
+            <div class="links-wrapper-5">
+                <h3>Follow</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Telegram</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="my-apple-wrapper">
+            More ways to read: <a href="catalog.html">Browse the catalog</a>
+            or <a href="#membership">join the library</a> today.
+        </div>
+
+        <div class="copyright-wrapper">
+
+            <div class="copyright">
+                Copyright &copy; 2026 Hilco Library. All rights reserved.
+            </div>
+
+            <div class="footer-links-terms">
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Borrowing Rules</a></li>
+                    <li><a href="#">Site Map</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-country">
+                <div class="flag-wrapper">
+                    <img src="./images/Logos and Icons/ethiopia-flag.png" alt="Ethiopia Flag">
+                </div>
+                <div class="footer-country-name">
+                    Ethiopia
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

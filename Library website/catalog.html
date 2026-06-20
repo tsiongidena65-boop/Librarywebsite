@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog — Hilco Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== FIXED TRANSPARENT NAVIGATION ===== -->
+  <header class="navbar navbar-solid">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Home">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+          <path d="M3 4.5A1.5 1.5 0 0 1 4.5 3H11v16H4.5A1.5 1.5 0 0 0 3 20.5V4.5Zm10 14.5V3h6.5A1.5 1.5 0 0 1 21 4.5v14a1.5 1.5 0 0 0-1.5-1.5H13Z"/>
+        </svg>
+        <span>Hilco Library</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html#discover">Discover</a></li>
+        <li><a href="catalog.html">Catalog</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+        <li><a href="index.html#visit">Visit</a></li>
+        <li>
+          <a href="#" class="nav-search" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="catalog-head">
+    <h1>Browse the Catalog</h1>
+    <p>120,000 titles, curated into collections you'll love.</p>
+
+    <!-- search bar (visual) -->
+    <div class="catalog-search">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <input type="text" placeholder="Search titles, authors, subjects…" aria-label="Search the catalog" />
+    </div>
+
+    <!-- filter chips -->
+    <div class="filter-chips">
+      <a href="#" class="chip chip-active">All</a>
+      <a href="#" class="chip">Fiction</a>
+      <a href="#" class="chip">Science</a>
+      <a href="#" class="chip">History</a>
+      <a href="#" class="chip">Self-help</a>
+      <a href="#" class="chip">Rare</a>
+    </div>
+  </section>
+
+  <!-- ===== BOOK GRID ===== -->
+  <section class="book-grid">
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=500&q=80" alt="Cover of Atomic Habits" />
+        <span class="book-tag">Self-help</span>
+      </div>
+      <h3>Atomic Habits</h3>
+      <p class="book-author">James Clear</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★★</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1592496431122-2349e0fbc666?auto=format&fit=crop&w=500&q=80" alt="Cover of Sapiens" />
+        <span class="book-tag">History</span>
+      </div>
+      <h3>Sapiens</h3>
+      <p class="book-author">Yuval Noah Harari</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★★</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=500&q=80" alt="Cover of The Midnight Library" />
+        <span class="book-tag">Fiction</span>
+      </div>
+      <h3>The Midnight Library</h3>
+      <p class="book-author">Matt Haig</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★☆</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=500&q=80" alt="Cover of A Brief History of Time" />
+        <span class="book-tag">Science</span>
+      </div>
+      <h3>A Brief History of Time</h3>
+      <p class="book-author">Stephen Hawking</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★★</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=500&q=80" alt="Cover of The Great Gatsby" />
+        <span class="book-tag">Rare</span>
+      </div>
+      <h3>The Great Gatsby</h3>
+      <p class="book-author">F. Scott Fitzgerald</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★★</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?auto=format&fit=crop&w=500&q=80" alt="Cover of Thinking, Fast and Slow" />
+        <span class="book-tag">Science</span>
+      </div>
+      <h3>Thinking, Fast and Slow</h3>
+      <p class="book-author">Daniel Kahneman</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★☆</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1535905557558-afc4877a26fc?auto=format&fit=crop&w=500&q=80" alt="Cover of 1984" />
+        <span class="book-tag">Fiction</span>
+      </div>
+      <h3>1984</h3>
+      <p class="book-author">George Orwell</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★★</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+    <article class="book-card">
+      <div class="book-cover">
+        <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=500&q=80" alt="Cover of Educated" />
+        <span class="book-tag">History</span>
+      </div>
+      <h3>Educated</h3>
+      <p class="book-author">Tara Westover</p>
+      <div class="book-foot">
+        <span class="book-stars">★★★★★</span>
+        <a href="#" class="book-btn">Borrow</a>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Library</h4>
+        <a href="catalog.html">Collections</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Digital Lending</a>
+      </div>
+      <div>
+        <h4>Students</h4>
+        <a href="#">Study Rooms</a>
+        <a href="#">Membership</a>
+        <a href="#">Events</a>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <a href="#">Opening Hours</a>
+        <a href="#">Directions</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">Newsletter</a>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 Hilco Library. Designed for readers, by readers.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilco Library — The Library Reimagined</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== FIXED TRANSPARENT NAVIGATION ===== -->
+  <header class="navbar">
+    <nav class="nav-inner">
+      <a href="#" class="nav-logo" aria-label="Home">
+        <!-- book icon -->
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+          <path d="M3 4.5A1.5 1.5 0 0 1 4.5 3H11v16H4.5A1.5 1.5 0 0 0 3 20.5V4.5Zm10 14.5V3h6.5A1.5 1.5 0 0 1 21 4.5v14a1.5 1.5 0 0 0-1.5-1.5H13Z"/>
+        </svg>
+        <span>Hilco Library</span>
+      </a>
+
+      <!-- hidden checkbox toggles mobile menu (pure CSS) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="#discover">Discover</a></li>
+        <li><a href="catalog.html">Catalog</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li>
+          <a href="#" class="nav-search" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO WITH BACKGROUND IMAGE ===== -->
+  <section class="hero" id="discover">
+    <div class="hero-content">
+      <h1>Hilco Library</h1>
+      <p class="hero-tagline">Where every page begins a journey.</p>
+      <div class="hero-actions">
+        <a href="#collections" class="btn btn-primary">Explore Collections</a>
+        <a href="#reviews" class="btn btn-link">See what readers say ›</a>
+      </div>
+    </div>
+    <p class="hero-scroll">Scroll to discover</p>
+  </section>
+
+  <!-- ===== FEATURE / PROMO TILES (Apple-style) ===== -->
+  <section class="tiles" id="collections">
+    <article class="tile tile-light">
+      <div class="tile-text">
+        <h2>The Reading Room</h2>
+        <p>Quiet corners, warm light, infinite stories.</p>
+        <a href="catalog.html" class="tile-cta">Take a tour ›</a>
+      </div>
+      <img class="tile-img" src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80" alt="Sunlit library reading room" />
+    </article>
+
+    <article class="tile tile-dark">
+      <div class="tile-text">
+        <h2>Rare &amp; Classic</h2>
+        <p>First editions and timeless collections, curated for you.</p>
+        <a href="catalog.html" class="tile-cta light">Browse rare books ›</a>
+      </div>
+      <img class="tile-img" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=80" alt="Shelves of classic books" />
+    </article>
+  </section>
+
+  <!-- ===== ICON FEATURES ===== -->
+  <section class="features">
+    <h2 class="section-title">A library built around you.</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M2 6.5C2 6 2.4 5.6 3 5.6c3 0 6 .8 9 2.4 3-1.6 6-2.4 9-2.4.6 0 1 .4 1 1v11c0 .6-.4 1-1 1-3 0-6 .8-9 2.4-3-1.6-6-2.4-9-2.4-.6 0-1-.4-1-1v-11Z"/><line x1="12" y1="8" x2="12" y2="21"/>
+          </svg>
+        </span>
+        <h3>120,000+ Titles</h3>
+        <p>From bestsellers to scholarly archives, all in one place.</p>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 14h3"/>
+          </svg>
+        </span>
+        <h3>Digital Lending</h3>
+        <p>Borrow e-books and audiobooks instantly to any device.</p>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>
+          </svg>
+        </span>
+        <h3>Student Spaces</h3>
+        <p>Bookable study rooms and collaborative learning zones.</p>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+          </svg>
+        </span>
+        <h3>Open 7 Days</h3>
+        <p>Extended hours during exams, with 24/7 online access.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STUDENT REVIEWS ===== -->
+  <section class="reviews" id="reviews">
+    <h2 class="section-title">Loved by students.</h2>
+    <p class="section-sub">Real reviews from readers across campus.</p>
+
+    <div class="review-grid">
+      <figure class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>“I read <em>Fikir Eske Mekabir</em> here in one weekend. The reading room is the calmest place on campus — it genuinely changed how I study.”</blockquote>
+        <figcaption class="reviewer">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=80" alt="Selamawit Girma" />
+          <div>
+            <strong>Selamawit Girma</strong>
+            <span>Psychology, Year 2</span>
+          </div>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>“Found a rare copy of <em>Oromay</em> in the collection. The digital lending app means I never lose my place between visits.”</blockquote>
+        <figcaption class="reviewer">
+          <img src="https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?auto=format&fit=crop&w=200&q=80" alt="Yonas Tadesse" />
+          <div>
+            <strong>Yonas Tadesse</strong>
+            <span>History, Year 3</span>
+          </div>
+        </figcaption>
+      </figure>
+
+      <figure class="review-card">
+        <div class="stars">★★★★☆</div>
+        <blockquote>“<em>Atomic Habits</em> hit different reading it by the window here. Booking a study room takes ten seconds. Honestly my favourite spot.”</blockquote>
+        <figcaption class="reviewer">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&q=80" alt="Meron Haile" />
+          <div>
+            <strong>Meron Haile</strong>
+            <span>Engineering, Year 1</span>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== VISIT / CTA STRIP ===== -->
+  <section class="visit" id="visit">
+    <div class="visit-overlay">
+      <h2>Your next chapter starts here.</h2>
+      <p>Get a free membership and borrow your first book today.</p>
+      <a href="#" class="btn btn-primary">Join the Library</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Library</h4>
+        <a href="catalog.html">Collections</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Digital Lending</a>
+      </div>
+      <div>
+        <h4>Students</h4>
+        <a href="#">Study Rooms</a>
+        <a href="#">Membership</a>
+        <a href="#">Events</a>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <a href="#">Opening Hours</a>
+        <a href="#">Directions</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">Newsletter</a>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 Hilco Library. Designed for readers, by readers.</p>
+  </footer>
+
+</body>
+</html>
